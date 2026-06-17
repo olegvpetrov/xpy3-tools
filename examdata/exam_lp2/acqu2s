@@ -1,0 +1,24 @@
+##TITLE= Parameter file, TopSpin 4.1.4
+##JCAMPDX= 5.0
+##DATATYPE= Parameter Values
+##NPOINTS= 4	$$ modification sequence number
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= opetrov
+$$ 2026-06-16 19:00:52.791 +0200  opetrov@ntc16
+$$ /media/opetrov/LaCie/DATA/CUNI/ntc2/python_lp2/931/acqu2s
+$$ process /opt/topspin4.1.4/prog/au/bin/xfshear
+##$ACQT0= 0
+##$BF1= 92.3677652916667
+##$FnILOOP= 0
+##$FnMODE= 5
+##$NUC1= <1H>
+##$NusJSP= 0
+##$NusT2= 1
+##$NusTD= 160
+##$O1= 2317.85648981031
+##$ProjAngle= 0
+##$SFO1= 92.3677652916667
+##$SW= 216.525753728551
+##$SW_h= 20000
+##$TD= 160
+##END=

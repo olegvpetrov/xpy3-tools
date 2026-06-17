@@ -1,0 +1,433 @@
+
+Report of AU program poptau
+# Start time: 2024-07-01 18:32:26.293 +0200
+
+
+Report of AU program poptau
+# Start time: 2024-07-01 18:32:52.496 +0200
+
+Number of experiments: 9
+total experiment time will be: 25 min  3 sec
+
+F1P=29.963ppm F2P=-34.365ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=999
+
+Linear optimization of P 1 in 9 steps, as Step: Group 0
+starting at 1.000000000   endval= 5.000000000  
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+Experiment        P 1         Maximum point   Minimum point       Integral
+     1       1.000000000000        47804462       -21246515       2258131.728530
+     2       1.500000000000       154320773       -22240728       7563801.623726
+     3       2.000000000000       304610290       -19602760      14546477.481805
+     4       2.500000000000       399980579       -18406150      19711621.026201
+     5       3.000000000000       466485353       -17147087      22769832.516739
+     6       3.500000000000       470981905       -17206251      22505824.914847
+     7       4.000000000000       403225037       -19348637      20921353.201601
+     8       4.500000000000       273390855       -14097606      14303425.795488
+     9       5.000000000000        97440332       -15690958       5974320.147016
+poptau for P 1 finished.
+POSMAX at experiment 6:  P 1 = 3.500000  
+
+
+Report of AU program poptau
+# Start time: 2024-07-01 20:05:43.194 +0200
+
+Number of experiments: 18
+total experiment time will be: 50 min  6 sec
+
+F1P=29.963ppm F2P=-34.365ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=998
+
+Linear optimization of P 1 in 9 steps, as Step: Group 0
+starting at 1.000000000   endval= 5.000000000  
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+Experiment        P 1         Maximum point   Minimum point       Integral
+     1       1.000000000000        50633767       -18829006       1566944.751092
+     2       1.500000000000       157243847       -14940607       7929465.804949
+     3       2.000000000000       301609694       -18579562      14904137.563319
+     4       2.500000000000       407011875       -17541177      19222161.541485
+     5       3.000000000000       464974387       -18925545      23048610.179767
+     6       3.500000000000       476697150       -17471879      22917642.973071
+     7       4.000000000000       398670740       -17934899      19936228.282387
+     8       4.500000000000       260684807       -16567632      13712467.263464
+     9       5.000000000000       109486619       -18708307       6411831.483988
+poptau for P 1 finished.
+POSMAX at experiment 6:  P 1 = 3.500000  
+
+PH_mode=1  FT_mod=6
+
+
+PROCNO=997
+
+Linear optimization of P 2 in 9 steps, as Step: Group 0
+starting at 0.600000000   endval= 2.200000000  
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+Experiment        P 2         Maximum point   Minimum point       Integral
+     1       0.600000000000       173551029       -20404478       8618958.452693
+     2       0.800000000000       324716801       -22079756      15023430.705968
+     3       1.000000000000       438345945       -19920334      20707619.288937
+     4       1.200000000000       471458073       -15158187      23473138.994905
+     5       1.400000000000       426124919       -17264947      21147124.675400
+     6       1.600000000000       338774537       -17630166      16914129.717613
+     7       1.800000000000       210634926       -17365000       9441950.125910
+     8       2.000000000000       100299419       -16207476       4922064.469432
+     9       2.200000000000        49771419       -17534438       2358001.414119
+poptau for P 2 finished.
+POSMAX at experiment 4:  P 2 = 1.200000  
+
+
+Report of AU program poptau
+# Start time: 2024-07-01 21:15:03.207 +0200
+
+Number of experiments: 18
+total experiment time will be: 50 min  6 sec
+
+F1P=29.963ppm F2P=-34.365ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=996
+
+Linear optimization of P 2 in 9 steps, as Step: Group 0
+starting at 0.600000000   endval= 2.200000000  
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+Experiment        P 2         Maximum point   Minimum point       Integral
+     1       0.600000000000       184105111       -19491512       8588625.137555
+     2       0.800000000000       323618877       -14287160      16089300.732169
+     3       1.000000000000       413189361       -15276128      20380640.570597
+     4       1.200000000000       408469614       -21678447      20698809.631732
+     5       1.400000000000       348632292       -19399657      17620534.780932
+     6       1.600000000000       230056899       -15913440      11637714.147744
+     7       1.800000000000       131056445       -13949185       6053861.783115
+     8       2.000000000000        74175189       -16670192       3138948.416303
+     9       2.200000000000        53355969       -15904414       2925316.324600
+poptau for P 2 finished.
+POSMAX at experiment 3:  P 2 = 1.000000  
+
+PH_mode=1  FT_mod=6
+
+
+PROCNO=995
+
+Linear optimization of P 1 in 9 steps, as Step: Group 0
+starting at 1.000000000   endval= 5.000000000  
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+Experiment        P 1         Maximum point   Minimum point       Integral
+     1       1.000000000000        54306416       -20181472       2781044.409753
+     2       1.500000000000       197637211       -22765603       9260029.083697
+     3       2.000000000000       336566774       -14538472      15965020.299854
+     4       2.500000000000       416419513       -17168404      20446757.283115
+     5       3.000000000000       450242105       -16914560      22239757.910480
+     6       3.500000000000       409593623       -15074898      20146631.776565
+     7       4.000000000000       275991004       -17498834      13928641.038574
+     8       4.500000000000       114268835       -19492072       6397536.383552
+     9       5.000000000000        28509392       -93116358      -2192368.322416
+poptau for P 1 finished.
+POSMAX at experiment 5:  P 1 = 3.000000  
+
+
+Report of AU program poptau
+# Start time: 2024-07-07 18:16:31.292 +0200
+
+Number of experiments: 8
+total experiment time will be: 11 min 20 sec
+
+F1P=13.282ppm F2P=-20.333ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=999
+
+Linear optimization of PLW 11 in 8 steps, as Step: Group 0
+starting at 150.000000000 endval= 220.000000000
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+poptaustop was executed for PLW 11, step 4
+
+Report of AU program poptau
+# Start time: 2024-07-07 18:28:42.393 +0200
+
+Number of experiments: 8
+total experiment time will be: 11 min 20 sec
+
+F1P=13.282ppm F2P=-20.333ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=999
+
+Linear optimization of PLW 11 in 8 steps, as Step: Group 0
+starting at 100.000000000 endval= 240.000000000
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+poptaustop was executed for PLW 11, step 3
+
+Report of AU program poptau
+# Start time: 2024-07-07 18:30:48.592 +0200
+
+Number of experiments: 8
+total experiment time will be: 11 min 20 sec
+
+F1P=13.282ppm F2P=-20.333ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=999
+
+Linear optimization of PLW 11 in 8 steps, as Step: Group 0
+starting at 100.000000000 endval= 240.000000000
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+zg returns -1  for PLW 11, step 8
+
+Experiment     PLW 11         Maximum point   Minimum point       Integral
+     1     100.000000000000       440541839       -45727009      22660551.095768
+     2     120.000000000000       483401280       -43846515      25204196.868597
+     3     140.000000000000       471642889       -46912568      27430024.447661
+     4     160.000000000000       458090985       -57705992      27083718.351893
+     5     180.000000000000       472195208       -50160376      27162140.810690
+     6     200.000000000000       456686803       -56872169      27127165.723831
+     7     220.000000000000       438346010       -81690762      25909828.692650
+     8     240.000000000000       438346010       -81690762      25909828.692650
+poptau for PLW 11 finished.
+POSMAX at experiment 2:  PLW 11 = 120.000000  
+
+
+Report of AU program poptau
+# Start time: 2024-07-07 19:15:12.486 +0200
+
+Number of experiments: 11
+total experiment time will be: 15 min 35 sec
+
+F1P=13.282ppm F2P=-20.333ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=998
+
+Linear optimization of P 11 in 11 steps, as Step: Group 0
+starting at 0.500000000   endval= 2.500000000  
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+poptaustop was executed for P 11, step 2
+
+Report of AU program poptau
+# Start time: 2024-07-07 19:17:34.710 +0200
+
+Number of experiments: 11
+total experiment time will be: 15 min 35 sec
+
+F1P=13.282ppm F2P=-20.333ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=998
+
+Linear optimization of P 11 in 11 steps, as Step: Group 0
+starting at 0.500000000   endval= 2.500000000  
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+poptaustop was executed for P 11, step 7
+
+Report of AU program poptau
+# Start time: 2024-07-07 19:57:52.525 +0200
+
+Number of experiments: 9
+total experiment time will be: 12 min 45 sec
+
+F1P=13.282ppm F2P=-20.333ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=997
+
+Linear optimization of CNST 11 in 9 steps, as Step: Group 0
+starting at -20.000000000 endval= 20.000000000 
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+poptaustop was executed for CNST 11, step 7
+
+Report of AU program poptau
+# Start time: 2024-07-10 11:10:05.553 +0200
+
+Number of experiments: 11
+total experiment time will be: 30 min 26 sec
+
+F1P=13.391ppm F2P=-16.616ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=999
+
+Linear optimization of CNST 31 in 11 steps, as Step: Group 0
+starting at 19995.000000000 endval= 20005.000000000
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+Experiment    CNST 31         Maximum point   Minimum point       Integral
+     1   19995.000000000000       438037190       -70055390      31188454.975062
+     2   19996.000000000000       456263330       -86565743      33541027.937656
+     3   19997.000000000000       453564453       -58895505      31802023.730673
+     4   19998.000000000000       470184255       -74892800      32700356.396509
+     5   19999.000000000000       497591563       -66246998      32629623.411471
+     6   20000.000000000000       475254774       -89716782      32846476.668329
+     7   20001.000000000000       470046804       -77757235      32684552.431421
+     8   20002.000000000000       474635521       -74455438      32564367.413965
+     9   20003.000000000000       449122194       -59943782      29426830.960100
+    10   20004.000000000000       430303190       -70147509      30272063.643392
+    11   20005.000000000000       429768783       -60956891      28179695.246883
+poptau for CNST 31 finished.
+POSMAX at experiment 5:  CNST 31 = 19999.000000  
+
+
+Report of AU program poptau
+# Start time: 2024-07-10 11:44:53.367 +0200
+
+Number of experiments: 11
+total experiment time will be: 30 min 26 sec
+
+F1P=13.391ppm F2P=-16.616ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=998
+
+Linear optimization of CNST 31 in 11 steps, as Step: Group 0
+starting at 19990.000000000 endval= 20010.000000000
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+Experiment    CNST 31         Maximum point   Minimum point       Integral
+     1   19990.000000000000       280608855      -131220073      10450452.980050
+     2   19992.000000000000       264892678      -119725610      13670991.271820
+     3   19994.000000000000       284763725      -185734993      13215875.620948
+     4   19996.000000000000       299286430      -167037046      15135962.411471
+     5   19998.000000000000       317709920      -168177869      15473136.965087
+     6   20000.000000000000       294043771      -216882028      14397205.528678
+     7   20002.000000000000       220858364      -153333645      11300683.296758
+     8   20004.000000000000       148985712      -110199776       6401028.700748
+     9   20006.000000000000       116317100      -132604432       1813359.593516
+    10   20008.000000000000        74761185      -241901623      -5194438.087282
+    11   20010.000000000000        99377805      -336442880      -9085274.922693
+poptau for CNST 31 finished.
+POSMAX at experiment 5:  CNST 31 = 19998.000000  
+
+
+Report of AU program poptau
+# Start time: 2024-07-10 12:23:28.949 +0200
+
+Number of experiments: 21
+total experiment time will be: 58 min  6 sec
+
+F1P=12.681ppm F2P=-19.950ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=997
+
+Linear optimization of CNST 31 in 21 steps, as Step: Group 0
+starting at 19990.000000000 endval= 20010.000000000
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+Experiment    CNST 31         Maximum point   Minimum point       Integral
+     1   19990.000000000000        87270677      -113735566       -678338.919725
+     2   19991.000000000000       116829599       -77209875       -194469.185780
+     3   19992.000000000000       116469599       -54683717        357419.268349
+     4   19993.000000000000       119744761       -34076382       1728191.672018
+     5   19994.000000000000        95641853       -34467853       3206684.548165
+     6   19995.000000000000       145666675       -37675286       3747437.837156
+     7   19996.000000000000       204651916       -42828654       4986411.422018
+     8   19997.000000000000       277383443       -37826844       5046173.614679
+     9   19998.000000000000       330434860       -37211581       6823191.479358
+    10   19999.000000000000       359902064       -66240383       5931176.038991
+    11   20000.000000000000       355933744       -59131217       6095556.770642
+    12   20001.000000000000       327743823       -93224112       4689520.784404
+    13   20002.000000000000       295621424       -72304577       5197222.190367
+    14   20003.000000000000       289588932       -85059162       4043709.905963
+    15   20004.000000000000       184032880       -97645129       2005339.378440
+    16   20005.000000000000       123507371       -92085472        683758.314220
+    17   20006.000000000000        93381667       -86678208        428592.770642
+    18   20007.000000000000        55290216       -75196948       -278192.323394
+    19   20008.000000000000        41347933       -66013497      -1433302.275229
+    20   20009.000000000000        43015261       -50824658      -1016499.149083
+    21   20010.000000000000        35788003       -76649672      -1064638.961009
+poptau for CNST 31 finished.
+POSMAX at experiment 10:  CNST 31 = 19999.000000  
+
+
+Report of AU program poptau
+# Start time: 2024-07-10 15:25:10.584 +0200
+
+Number of experiments: 11
+total experiment time will be: 30 min 26 sec
+
+F1P=12.681ppm F2P=-19.950ppm
+Target directory for serfile: /nmrdata/data/opetrov/nmr/Al(acac)3/897
+PH_mode=1  FT_mod=6
+
+
+PROCNO=999
+
+Linear optimization of CNST 31 in 11 steps, as Step: Group 0
+starting at 19995.000000000 endval= 20005.000000000
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+Experiment    CNST 31         Maximum point   Minimum point       Integral
+     1   19995.000000000000       143931259       -35732171       3945849.201835
+     2   19996.000000000000       232206626       -48462892       5168845.596330
+     3   19997.000000000000       297972411       -45018069       4894491.591743
+     4   19998.000000000000       308425598       -43149444       6265917.227064
+     5   19999.000000000000       358699157       -56625947       6402827.461009
+     6   20000.000000000000       366748381       -63289455       6644950.573394
+     7   20001.000000000000       344253803       -72858213       6082742.788991
+     8   20002.000000000000       310948430       -85158105       4702680.247706
+     9   20003.000000000000       252611771       -99900196       3979095.254587
+    10   20004.000000000000       200798194       -98468064       2476361.199541
+    11   20005.000000000000       140063645       -95271450        828022.240826
+poptau for CNST 31 finished.
+POSMAX at experiment 6:  CNST 31 = 20000.000000  
+
+
+Report of AU program poptau
+# Start time: 2024-07-10 15:57:04.418 +0200
+
+Number of experiments: 11
+total experiment time will be: 30 min 26 sec
+
+F1P=12.681ppm F2P=-19.950ppm
+Target directory for serfile: /nmrdata/data/opetrov/nmr/Al(acac)3/896
+PH_mode=1  FT_mod=6
+
+
+PROCNO=998
+
+Linear optimization of CNST 31 in 11 steps, as Step: Group 0
+starting at 19995.000000000 endval= 20005.000000000
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+poptaustop was executed for CNST 31, step 3

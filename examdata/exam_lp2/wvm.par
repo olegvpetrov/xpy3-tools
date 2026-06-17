@@ -1,0 +1,19 @@
+## Wavemaker parameter file. 
+## PULPROG: op_stmasdqfz 
+
+op_stmasdqfz_sp3:f1 
+  sinc90n(30 kHz)
+  nuc = 27Al 
+  p90 =   0.700 us
+  pl =  220.000000 W
+  BF =  130.4015510 MHz
+  ofs =  -2.160000 ppm 
+
+op_stmasdqfz_sp4:f1 
+  sinc180n(30 kHz)
+  nuc = 27Al 
+  p90 =   0.700 us
+  pl =  220.000000 W
+  BF =  130.4015510 MHz
+  ofs =  -2.160000 ppm 
+

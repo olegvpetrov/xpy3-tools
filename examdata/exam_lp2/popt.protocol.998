@@ -1,0 +1,16 @@
+
+Report of AU program poptau
+# Start time: 2024-07-10 15:57:10.947 +0200
+
+F1P=12.681ppm F2P=-19.950ppm
+PH_mode=1  FT_mod=6
+
+
+PROCNO=998
+
+Linear optimization of CNST 31 in 11 steps, as Step: Group 0
+starting at 19995.000000000 endval= 20005.000000000
+OPTIMUM= POSMAX
+VARMOD= LIN
+
+poptaustop was executed for CNST 31, step 3

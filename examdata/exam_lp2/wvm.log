@@ -1,0 +1,36 @@
+
+WaveMaker (rev 3.5 PL8) log file: Fri Jul 12 21:08:05 2024
+ 
+userA1: sp3:wvm: sinc90n(30 kHz)
+userA2: sp4:wvm: sinc180n(30 kHz)
+Pulprog: /opt/topspin3.2/exp/stan/nmr/lists/pp/user/op_stmasdqfz 
+Opening: /nmrdata/data/opetrov/nmr/Al(acac)3/234/wvm.par
+
+wvm WARNING: BW0calc(): very low rot-n angle - null optimization skipped. 
+
+
+sp3(p3): 
+ spnam3: op_stmasdqfz_sp3.wv (529 steps, stepsize 0.1000 us, phi(max) = 0.00 deg)
+ p3: 0.0529000 ms
+ spw3: 0.1112756 W (9.54 dB), B1max = 8032.1 Hz (ref: p90=0.70 us @ -23.42 dB)
+ B1rms = 5391.5 Hz, 0.0501362 W (13.00 dB)
+ SP saved in /opt/topspin3.2/exp/stan/nmr/lists/wave/user/op_stmasdqfz_sp3.wv 
+
+sp4(p4): 
+ spnam4: op_stmasdqfz_sp4.wv (473 steps, stepsize 0.1000 us, phi(max) = 0.00 deg)
+ p4: 0.0473000 ms
+ spw4: 0.5569860 W (2.54 dB), B1max = 17970.2 Hz (ref: p90=0.70 us @ -23.42 dB)
+ B1rms = 12060.9 Hz, 0.2508984 W (6.01 dB)
+ SP saved in /opt/topspin3.2/exp/stan/nmr/lists/wave/user/op_stmasdqfz_sp4.wv 
+
+Experiment Setup:
+
+ p3 = 52.9000 us 
+ p4 = 47.3000 us 
+ spnam3 = op_stmasdqfz_sp3.wv 
+ spnam4 = op_stmasdqfz_sp4.wv 
+ spw3 = 0.111276 W (8032.13 Hz)
+ spw4 = 0.556986 W (17970.19 Hz)
+
+Wavemaker auto-setup completed
+

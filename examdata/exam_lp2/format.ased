@@ -1,0 +1,354 @@
+#*******************************************************************
+#
+# $Source: /sc/CvsTree/sc/gen/src/form/ased_acqu.form,v $
+#
+# Copyright (c) 1995 - 2008
+# BRUKER BioSpin GmbH
+# D-76287 Rheinstetten, Germany
+#
+# All Rights Reserved
+#
+#
+# $Id: ased_acqu.form,v 1.18.2.1 2011/02/25 13:20:57 es Exp $
+#*******************************************************************
+EDIT_PAR COMMAND FILE
+
+DI_MODE         LONG
+ED_ENTRY        ACQU
+ORDER           FILE
+
+
+HEADER		"====== General ======"
+NAME		PULPROG
+END
+NAME		TD
+END
+NAME		SW
+END
+T_NAME		SWH
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1e38
+		REL	"SWH=SW*SFO1"
+		INV_REL "SW=SWH/SFO1"
+		UNIT	"Hz"
+		FORMAT	"%14.2f Hz"
+		TEXT	"sweep width"
+END
+T_NAME          AQ
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1e38
+		REL	"AQ=aqcalc(SW,SFO1,TD,DIGTYP)"
+		INV_REL	"TD=tdcalc(SW,SFO1,1.0e6*AQ,DIGTYP)"
+		UNIT	"sec"
+		FORMAT	"%14.7f sec"
+                TEXT	"acquisition time"
+END
+NAME		RG
+END
+T_NAME          DW
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1e38
+		REL	"DW=1/(2*SW*SFO1)"
+		INV_REL	"SW=1000000/(2*(0.005+DW)*SFO1)"
+		UNIT	"usec"
+		FORMAT	"%14.3f usec"
+		TEXT	"dwell time "
+END
+NAME		DE
+		FORMAT	"%14.2f usec"
+END
+T_NAME		CNST11
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -1e38 1e38
+		REL	"CNST11=CNST[11]"
+		INV_REL	"CNST[11]=CNST11"
+		FORMAT	"%14.7f"
+		TEXT		"to adjust t=0 for acquisition, if digmod = baseopt"
+END
+T_NAME		CNST31
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -1e38 1e38
+		REL	"CNST31=CNST[31]"
+		INV_REL	"CNST[31]=CNST31"
+		FORMAT	"%14.7f"
+		TEXT		"spinning frequency"
+END
+T_NAME		d0
+		TYPE	R32
+		SUBRANGE 0.0 1e8
+		CLASS	ACQU
+		REL	"d0=(1s*l0/cnst31)-p11/2-p4-p12/2-0.05u"
+		INV_REL	"D[0]=d0"
+		UNIT	"sec"
+		TEXT	"d0=(1s*l0/cnst31)-p11/2-p4-p12/2-0.05u"
+		FORMAT	"%14.8f sec"
+		NONEDIT
+END
+T_NAME		D1
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1e38
+		REL	"D1=D[1]"
+		INV_REL	"D[1]=D1"
+		UNIT	"sec"
+		FORMAT	"%14.8f sec"
+		TEXT		"recycle delay"
+END
+T_NAME		D4
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1e38
+		REL	"D4=D[4]"
+		INV_REL	"D[4]=D4"
+		UNIT	"sec"
+		FORMAT	"%14.8f sec"
+		TEXT		"z-filter delay, typ. 20 us"
+END
+NAME		DS
+		TEXT	"number of dummy scans"
+END
+T_NAME		IN0
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1e38
+		REL	"IN0=IN[0]"
+		INV_REL	"IN[0]=IN0"
+		UNIT	"sec"
+		FORMAT	"%14.8f sec"
+		TEXT		"=1/spinning frequency for rotor synchronisation,"
+END
+T_NAME		inf1
+		TYPE	R32
+		SUBRANGE -1e38 1e38
+		CLASS	ACQU
+		REL	"inf1=in0"
+		INV_REL	"D[0]=inf1"
+		UNIT	"usec"
+		TEXT	"inf1=in0"
+		FORMAT	"%14.2f usec"
+		NONEDIT
+END
+T_NAME		L0
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1e38
+		REL	"L0=L[0]"
+		INV_REL	"L[0]=L0"
+		FORMAT	"%14.0f"
+		TEXT		"= number of rotor periods for 1. increment"
+END
+NAME		NS
+		TEXT		"16 * n"
+END
+HEADER		"======== CHANNEL f1 ========"
+NAME		SFO1
+		FORMAT	"%14.7f MHz"
+		TEXT	"frequency of ch. 1"
+END
+NAME		O1
+		FORMAT	"%14.2f Hz"
+		TEXT	"frequency of ch. 1"
+END
+T_NAME		O1P
+		TYPE	R64
+		CLASS	ACQU
+		SUBRANGE -1e38 1e38
+		REL	"O1P=O1/BF1"
+		INV_REL	"O1=O1P*BF1"
+		UNIT	"ppm"
+		FORMAT	"%14.3f ppm"
+		TEXT	"frequency of ch. 1"
+END
+NAME		NUC1
+		NONEDIT
+		TEXT	"nucleus for channel 1"
+END
+T_NAME		P3
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1.0e10
+		REL	"P3=P[3]"
+		INV_REL	"P[3]=P3"
+		UNIT	"usec"
+		FORMAT	"%14.2f usec"
+		TEXT		"selective  90 degree pulse"
+END
+T_NAME		P4
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1.0e10
+		REL	"P4=P[4]"
+		INV_REL	"P[4]=P4"
+		UNIT	"usec"
+		FORMAT	"%14.2f usec"
+		TEXT		"selective 180 degree pulse"
+END
+T_NAME		P11
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1.0e10
+		REL	"P11=P[11]"
+		INV_REL	"P[11]=P11"
+		UNIT	"usec"
+		FORMAT	"%14.2f usec"
+		TEXT		"excitation pulse"
+END
+T_NAME		P12
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0.0 1.0e10
+		REL	"P12=P[12]"
+		INV_REL	"P[12]=P12"
+		UNIT	"usec"
+		FORMAT	"%14.2f usec"
+		TEXT		"mixing pulse"
+END
+T_NAME		PLW0
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0 912
+		REL	"PLW0=PLW[0]"
+		INV_REL	"PLW[0]=PLW0"
+		UNIT	"W"
+		FORMAT	"%14.5g W"
+		TEXT		"=0W, not used"
+END
+T_NAME		PLdB0
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -29.6999 1000
+		REL	"if(PLW[0]>0)PLdB0=-10*log(PLW[0])/LN10;else PLdB0=1000;"
+		INV_REL	"PLW[0]=0;if(PLdB0<1000)PLW[0]=pow(10.0,(-PLdB0)/10.0)"
+		UNIT	"dB"
+		FORMAT	"%14.2f -dBW"
+		TEXT	"power PL0 in -dBW"
+END
+T_NAME		PLW1
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0 912
+		REL	"PLW1=PLW[1]"
+		INV_REL	"PLW[1]=PLW1"
+		UNIT	"W"
+		FORMAT	"%14.5g W"
+		TEXT	"power PLW1 "
+END
+T_NAME		PLdB1
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -29.6999 1000
+		REL	"if(PLW[1]>0)PLdB1=-10*log(PLW[1])/LN10;else PLdB1=1000;"
+		INV_REL	"PLW[1]=0;if(PLdB1<1000)PLW[1]=pow(10.0,(-PLdB1)/10.0)"
+		UNIT	"dB"
+		FORMAT	"%14.2f -dBW"
+		TEXT	"power PL1 in -dBW"
+END
+T_NAME		PLW11
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0 912
+		REL	"PLW11=PLW[11]"
+		INV_REL	"PLW[11]=PLW11"
+		UNIT	"W"
+		FORMAT	"%14.5g W"
+		TEXT		"power for hard pules"
+END
+T_NAME		PLdB11
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -29.6999 1000
+		REL	"if(PLW[11]>0)PLdB11=-10*log(PLW[11])/LN10;else PLdB11=1000;"
+		INV_REL	"PLW[11]=0;if(PLdB11<1000)PLW[11]=pow(10.0,(-PLdB11)/10.0)"
+		UNIT	"dB"
+		FORMAT	"%14.2f -dBW"
+		TEXT	"power PL11 in -dBW"
+END
+NAME		SPNAM[3]
+		TEXT	"file name for SP3"
+END
+T_NAME		SPOAL3
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -1.0 1.0
+		REL	"SPOAL3=SPOAL[3]"
+		INV_REL	"SPOAL[3]=SPOAL3"
+		FORMAT	"%14.3f"
+		TEXT	"phase alignment of freq. offset in SP3"
+END
+T_NAME		SPOFFS3
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -1e38 1e38
+		REL	"SPOFFS3=SPOFFS[3]"
+		INV_REL	"SPOFFS[3]=SPOFFS3"
+		UNIT	"Hz"
+		FORMAT	"%14.2f Hz"
+		TEXT	"offset frequency for SP3"
+END
+T_NAME		SPW3
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0 912
+		REL	"SPW3=SPW[3]"
+		INV_REL	"SPW[3]=SPW3"
+		UNIT	"W"
+		FORMAT	"%14.5g W"
+		TEXT	"shaped pulse power SPW3"
+END
+T_NAME		SPdB3
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -29.6999 1000
+		REL	"if(SPW[3]>0)SPdB3=-10*log(SPW[3])/LN10;elseSPdB3=1000;"
+		INV_REL	"SPW[3]=0;if(SPdB3<1000)SPW[3]=pow(10.0,(-SPdB3)/10.0)"
+		UNIT	"dB"
+		FORMAT	"%14.2f -dBW"
+		TEXT	"power SPW3 in -dBW"
+END
+NAME		SPNAM[4]
+		TEXT	"file name for SP4"
+END
+T_NAME		SPOAL4
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -1.0 1.0
+		REL	"SPOAL4=SPOAL[4]"
+		INV_REL	"SPOAL[4]=SPOAL4"
+		FORMAT	"%14.3f"
+		TEXT	"phase alignment of freq. offset in SP4"
+END
+T_NAME		SPOFFS4
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -1e38 1e38
+		REL	"SPOFFS4=SPOFFS[4]"
+		INV_REL	"SPOFFS[4]=SPOFFS4"
+		UNIT	"Hz"
+		FORMAT	"%14.2f Hz"
+		TEXT	"offset frequency for SP4"
+END
+T_NAME		SPW4
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE 0 912
+		REL	"SPW4=SPW[4]"
+		INV_REL	"SPW[4]=SPW4"
+		UNIT	"W"
+		FORMAT	"%14.5g W"
+		TEXT	"shaped pulse power SPW4"
+END
+T_NAME		SPdB4
+		TYPE	R32
+		CLASS	ACQU
+		SUBRANGE -29.6999 1000
+		REL	"if(SPW[4]>0)SPdB4=-10*log(SPW[4])/LN10;elseSPdB4=1000;"
+		INV_REL	"SPW[4]=0;if(SPdB4<1000)SPW[4]=pow(10.0,(-SPdB4)/10.0)"
+		UNIT	"dB"
+		FORMAT	"%14.2f -dBW"
+		TEXT	"power SPW4 in -dBW"
+END

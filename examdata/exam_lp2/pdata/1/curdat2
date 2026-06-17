@@ -1,0 +1,17 @@
+##TITLE= Parameter file, TOPSPIN		Version 3.2
+##JCAMPDX= 5.0
+##DATATYPE= Parameter Values
+##NPOINTS= 1	$$ modification sequence number
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= opetrov
+$$ 2024-07-04 16:50:48.112 +0200  opetrov@ntc2
+$$ /nmrdata/data/opetrov/nmr/Al(acac)3/3092/pdata/1/curdat2
+$$ process /opt/topspin3.2/prog/mod/dataserver
+##$DATPATH3= <>
+##$DU3= <>
+##$EXPNO3= 0
+##$NAME3= <>
+##$PROCNO3= 0
+##$TYPE= <>
+##$USER3= <>
+##END=

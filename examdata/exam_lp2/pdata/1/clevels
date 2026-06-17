@@ -1,0 +1,28 @@
+##TITLE= Parameter file, TopSpin 4.2.0
+##JCAMPDX= 5.0
+##DATATYPE= Parameter Values
+##NPOINTS= 25	$$ modification sequence number
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= opetrov
+$$ 2026-06-17 13:14:40.935 +0200  opetrov@nt166
+$$ /media/opetrov/LaCie/DATA/CUNI/ntc2/python_lp2/931/pdata/1/clevels
+$$ process /opt/topspin4.2.0/prog/mod/dataserver
+##$LEVELS= (0..255)
+40000 50000 62500 78125 97656.2 122070.3 152587.9 190734.9 238418.6 298023.2
+372529 465661.3 582076.6 727595.8 909494.7 1136868.4 1421085.5 1776356.8
+2220446 2775557.6 3469447 4336808.7 5421010.9 6776263.6 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0
+##$LEVSIGN= 1
+##$MAXLEV= 24
+##$METHOD= 0
+##$NEGBASE= -40000
+##$NEGINCR= 1.25
+##$POSBASE= 40000
+##$POSINCR= 1.25
+##END=

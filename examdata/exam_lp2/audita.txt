@@ -1,0 +1,30 @@
+##TITLE= Audit trail, TopSpin 4.1.4
+##JCAMPDX= 5.01
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= opetrov
+$$ /media/opetrov/LaCie/DATA/CUNI/ntc2/python_lp2/931/audita.txt
+##AUDIT TRAIL=  $$ (NUMBER, WHEN, WHO, WHERE, PROCESS, VERSION, WHAT)
+(   1,<2024-08-09 16:02:24.127 +0200>,<opetrov>,<ntc2>,<go>,<TOPSPIN 3.2>,
+      <created by zg
+	started at 2024-08-09 08:50:49.593 +0200,
+	POWCHK enabled, PULCHK disabled,
+       configuration hash MD5:
+       7B 9D 1B F3 35 3B 9E 58 AB 67 68 5A 5C 04 2F F3
+       data hash MD5: 1K * 160
+       F8 D5 B3 E8 0A 74 D5 E4 E2 FF 4C EB DF DA 7B 20>)
+(   2,<2026-06-16 17:32:54.558 +0200>,<opetrov>,<ntc16>,<dirdata>,<TopSpin 4.1.4>,
+      <wrpa from 1 931 "Al(acac)3" "/media/opetrov/LaCie/DATA/CUNI/ntc2"
+       data hash MD5: 1K * 160
+       F8 D5 B3 E8 0A 74 D5 E4 E2 FF 4C EB DF DA 7B 20>)
+(   3,<2026-06-16 18:57:31.064 +0200>,<opetrov>,<ntc16>,<dirdata>,<TopSpin 4.1.4>,
+      <wrpa from 1 931 "python_lp2" "/media/opetrov/LaCie/DATA/CUNI/ntc2" overriding existing data
+       data hash MD5: 1K * 160
+       F8 D5 B3 E8 0A 74 D5 E4 E2 FF 4C EB DF DA 7B 20>)
+(   4,<2026-06-16 19:00:13.109 +0200>,<opetrov>,<ntc16>,<dirdata>,<TopSpin 4.1.4>,
+      <wrpa from 1 933 "python_lp2" "/media/opetrov/LaCie/DATA/CUNI/ntc2" overriding existing data
+       data hash MD5: 1K * 160
+       F8 D5 B3 E8 0A 74 D5 E4 E2 FF 4C EB DF DA 7B 20>)
+##END=
+
+$$ hash MD5
+$$ CF EF 08 AD FE 5B 0E 1E C8 24 CF 41 05 C5 9C E4

@@ -1,0 +1,16 @@
+# Each line is for 1 parameter. 
+# The options of each  parameter must be separated by # space or tab characters.
+# Lines beginning with the string 'global' are valid for all parameters.
+global serfile 1
+global aunm 0
+global enable_absf 0
+global overwrite 0
+global mash 0
+global no 0
+global noDisplayRunningTime 0
+global noStoreOptimum 0
+global correlate2DExp 0
+Off:	0	P12	POSMAX	0.6	2.2	9	LIN	0.2	
+Off:	0	P11	POSMAX	0.5	2.5	11	LIN	0.2	
+Off:	0	PLW11	POSMAX	100	220.0	7	LIN	20.0	
+Step:	0	CNST31	POSMAX	19995	20005.0	11	LIN	1	
