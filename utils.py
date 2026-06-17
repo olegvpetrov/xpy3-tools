@@ -15,7 +15,7 @@ import os
 
 import tkinter as tk
 import tkinter.ttk as ttk
-import threading, _thread
+import threading
 
 from bruker.api.topspin import Topspin
 from bruker.data.nmr import *
@@ -474,7 +474,7 @@ class PCA:
         
         Meant to be one-time calculation for given data shape.
     
-        Credits: Epps and Krivitzky 2019, doi.org/10.1007/s00348-019-2761-y
+        Credit to Epps and Krivitzky 2019, doi.org/10.1007/s00348-019-2761-y
                             
         Returns:
         ----------
@@ -486,11 +486,9 @@ class PCA:
         
         n = max(self.data.shape)
         m = min(self.data.shape)        
-
         beta = m / n
-        k = np.arange(m)
          
-        # the smallest and largest eigenvalues of E
+        # the smallest and the largest eigenvalues of E
         a = (1 - np.sqrt(beta))**2
         b = (1 + np.sqrt(beta))**2
         
@@ -506,6 +504,7 @@ class PCA:
         
 
 class ProgressbarThread(threading.Thread):
+
     def __init__(self, title='', maximum=None):
         threading.Thread.__init__(self, daemon=True)
         self.title = title 
@@ -513,6 +512,7 @@ class ProgressbarThread(threading.Thread):
         
         if maximum:
             self.maximum = int(maximum)
+            self.value = 1
             self.mode = 'determinate'
         else:    
             self.mode = 'indeterminate'   
@@ -525,19 +525,14 @@ class ProgressbarThread(threading.Thread):
         with self.lock:
             return
 
-    def close(self):
-        self.stop_event.set()
-        if self.mode == 'indeterminate':    
-            os._exit(1)
-
     def run(self):
-        self.root = tk.Tk()
-        self.root.resizable(0,0)
-        self.root.eval('tk::PlaceWindow . center')
-        self.root.title(self.title)
-        self.root.protocol("WM_DELETE_WINDOW", self.close)
-
-        self.pb = ttk.Progressbar(self.root, length=400, mode=self.mode)
+        window = tk.Tk()
+        window.resizable(0,0)
+        window.eval('tk::PlaceWindow . center')
+        window.title(self.title)
+        window.protocol("WM_DELETE_WINDOW", self.cancel)
+        
+        self.pb = ttk.Progressbar(window, length=400, mode=self.mode)
         if self.mode == 'determinate':  
             self.pb['value'] = 0
             self.pb['maximum'] = self.maximum
@@ -546,10 +541,36 @@ class ProgressbarThread(threading.Thread):
 
         self.pb.pack()
         self.lock.release()             # (2) Will release lock when finished
-        self.root.mainloop()    
+        
+        # check periodically if the stop event is set
+        def check_stop():
+            if self.stop_event.is_set():
+                window.withdraw()
+            else:
+                self.pb.after(100, check_stop)  # check again after 100 ms
 
-    def update(self, value: int):
-        self.pb['value'] = value
+        # start the periodic check
+        check_stop()
+        
+        # start the tkinter event loop
+        window.mainloop()
+        
+#    def set_maximum(self, value: int):
+#        self.pb['maximum'] = value
+
+    def update(self, value=None):
+        if value:
+            self.pb['value'] = value
+        else:
+            self.pb['value'] = self.value
+            self.value += 1    
+        
+    def close(self):
+        self.stop_event.set()   
+
+    def cancel(self):
+        os._exit(1)
+
 
 class ProgressbarToplevel:
     def __init__(self, master, title='', maximum=None):
@@ -581,7 +602,6 @@ class ProgressbarToplevel:
 
         self.pb.pack()
         self.top.protocol("WM_DELETE_WINDOW", lambda: 0) # not able to close the pop
-
  
     def update(self, value: int):
         self.pb['value'] = value
@@ -623,5 +643,17 @@ def fft(data, fcor=0.5, axis=-1):
     data[slicing] /= fcor
 
     return data_fft 
+    
+def interleave(arrays, axis=0):
+    ''' Interleave arrays according to given axis '''
+    shape = list(np.asanyarray(arrays[0]).shape)
+    if axis < 0:
+        axis += len(shape)        
+    assert 0 <= axis < len(shape), "'axis' is out of bounds"
+    shape[axis] = -1
+    return np.stack(arrays, axis=axis+1).reshape(shape) 
+    
+def rotate(z: complex, degrees: float) -> complex:
+    return z * 1j**(degrees/90)
 
 
