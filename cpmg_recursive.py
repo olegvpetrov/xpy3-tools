@@ -23,7 +23,7 @@ Usage requires Python 3.8+ environment
  - from TopSpin command line: xpy3 <script-name> 
 
 written by Oleg Petrov (oleg.petrov@matfyz.cuni.cz)
-version of June 30, 2023 
+version of June 17, 2026 
 
 """
 import brukerIO
@@ -84,7 +84,7 @@ def fitfunc():
 
 def _fitfunc(y, te) -> list: 
     '''
-    Fit func to data (x, y) using leastsq() from a SciPy optimization library
+    Fit func to data (x, y) using leastsq() from SciPy library
 
     :return: best-fit parameters for func
     '''
@@ -116,14 +116,13 @@ def func(p, te):
     z = np.exp(-p[1] * te)
     return p[0] * (2 * z**(w + 1) - z - 1) / (z - 1) + p[2] * w
 
-# The function to be called anytime 'Save & Quit' is pressed
+# This function is called anytime 'Save & Quit' is pressed
 def save():
 
     header = f'tau       {measure}'
     data = np.column_stack((xdata, signals[measure]))
 
     path = proton.getIdentifier() + '/ct1t2.001'
-    print(path)
     np.savetxt(path, data, fmt='%.4e', header=header, comments='', newline='\r\n') 
 
     root.destroy()  
@@ -151,7 +150,7 @@ starts, ends = _find_peak_segments(y == 0)
 period  = mode(ends - starts)
 
 if len(starts) == 1:
-    top.showError("Cannot find zero-separated segments in the signal:\nDivision into echoes aborted.")
+    top.showError("Cannot find zero-separated segments in the signal:\nMake sure program runs on proper data set.")
     sys.exit(0)
 
 # deal with missing echoes, if any:    
@@ -176,6 +175,17 @@ npc = pca.malinowski_indicator()
 midpoints = pca.evaluate_at_index(y2.shape[1]//2, n=npc)
 integrals = pca.evaluate(n=npc)
 integrals *= midpoints[0] / integrals[0]
+
+# phase the echo signal to maximize its Re part
+phi = np.mean(np.angle(midpoints[:10]))
+midpoints *= np.exp(-1j* phi)
+integrals *= np.exp(-1j* phi)
+integrals *= np.abs(midpoints[0]) / np.abs(integrals[0])
+
+# phase fid accordingly; downsize it for drawing, if too big
+skip = (len(y) / 12288).__ceil__()
+x = x[::skip]
+y = y[::skip] * np.exp(-1j* phi)
 
 signals = {'intensity': midpoints.real, 'area': integrals.real}
 measure = 'intensity' 
